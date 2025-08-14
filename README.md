@@ -1,0 +1,2 @@
+# cardscape
+Simple strategy game.
